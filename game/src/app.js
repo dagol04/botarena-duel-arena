@@ -97,7 +97,7 @@ function duelView(log, mode) {
     ${mode === 'arena' ? `<button class="btn" data-act="play">${state.playing ? '⏸ pause' : '▶ play'}</button>` : ''}
     <button class="btn" data-act="fwd">step forward ▶</button>
     <button class="btn" data-act="end">⏭</button>
-    <span class="pos">order ${step + 1} of 60 · playing ${playingIdx + 1} score ${p.scoreA}–${p.scoreB} · duel total ${log.totalX}–${log.totalY}</span>
+    <span class="pos">order ${step + 1} of 60 · playing ${playingIdx + 1} score so far ${entry.scoreA}–${entry.scoreB} · duel total ${log.totalX}–${log.totalY}</span>
   </div>`;
 }
 
